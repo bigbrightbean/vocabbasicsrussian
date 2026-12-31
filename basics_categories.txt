@@ -1,0 +1,360 @@
+1. Health
+   1. Common Illnesses
+   2. Chronic Illnesses
+   3. Symptoms & Pain
+   4. Pharmacy & Medicine
+   5. Clinic Visits & Hospital Stays
+   6. Surgery & Rehabilitation
+   7. Dental & Eye Care
+   8. Mental Health
+   9. Healthy Habits
+   10. Doctors, Nurses & Health Jobs
+
+2. Shops & Money
+   1. Convenience Store & Supermarket
+   2. Wet Market & Bargaining
+   3. Laundry, Hair Salon & Barber
+   4. Post Office & Repair Shops
+   5. Tuition Centre, Preschool & Daycare
+   6. Prices, Paying, Cash & Cards
+   7. Malls, Sales, Sizes & Fitting Rooms
+   8. Online Shopping, Returns & Refunds
+   9. Currency Exchange, Budgeting & Saving
+   10. Cashiers, Shopkeepers & Shop Jobs
+
+3. Life & Family
+   1. Love, Dating & Weddings
+   2. Breakups & Abusive Relationships
+   3. Friendship & Family Gatherings
+   4. Pregnancy, Birth & Baby Care
+   5. Growing Up, Toddlers & Toys
+   6. Ageing, Retirement & Life Milestones
+   7. Family Problems, Death & Funerals
+   8. Immediate, Extended, In-Law & Step-Family
+   9. Parenting, Childcare & Family Routines
+   10. Nannies, Carers & Life Event Jobs
+
+4. Body & Fitness
+   1. Head & Face
+   2. Arms, Hands & Legs
+   3. Inside the Body
+   4. The Five Senses
+   5. Body Movements
+   6. Gym & Workouts
+   7. Diet, Weight & Body Shape
+   8. Sleep & Rest
+   9. Cuts, Bruises & Sprains
+   10. Trainers, Physios & Fitness Jobs
+
+5. Home & Cleaning
+   1. Rooms & Furniture
+   2. Household Items & Cleaning Tools
+   3. Renting, Buying, Moving & Neighbours
+   4. Utilities, Bills & Home Repairs
+   5. Home Safety, Locks & Pests
+   6. Washing, Wiping & Cleaning Products
+   7. Dishes, Bedding & Making the Bed
+   8. Tidying, Rubbish & Bins
+   9. Floors, Bathrooms & Chore Routines
+   10. Cleaners, Maids, Movers & Home Jobs
+
+6. Kitchen, Food & Drinks
+   1. Kitchen Tools, Appliances & Food Storage
+   2. Cooking Methods, Cutting & Preparing
+   3. Baking, Recipes & Measuring
+   4. Spices, Tastes & Textures
+   5. Fruits & Vegetables
+   6. Meat, Seafood, Dairy & Eggs
+   7. Rice, Bread & Noodles
+   8. Snacks, Sweets, Hot & Cold Drinks
+   9. Diets, Food Allergies & Kitchen Safety
+   10. Chefs, Bakers & Food Jobs
+
+7. Eating Out
+   1. Restaurants & Cafes
+   2. Ordering Food
+   3. Fast Food
+   4. Street Food & Hawker Stalls
+   5. Menus & Dishes
+   6. Table Settings & Dining Manners
+   7. Paying the Bill
+   8. Complaints & Requests
+   9. Takeaway & Delivery
+   10. Waiters, Cooks & Restaurant Jobs
+
+8. Feelings & Personality
+   1. Happy & Sad Feelings
+   2. Anger, Fear & Worry
+   3. Surprise & Reactions
+   4. Love, Liking & Comforting Others
+   5. Stress, Calm, Confidence & Shame
+   6. Good & Bad Traits
+   7. Manners, Habits & Social Behaviour
+   8. Moods, Attitudes, Values & Beliefs
+   9. Describing People, Strengths & Weaknesses
+   10. Counsellors, Psychologists & Coaching Jobs
+
+9. Clothes & Beauty
+   1. Tops, Bottoms, Underwear & Sleepwear
+   2. Dresses, Outfits & Fashion Styles
+   3. Shoes & Accessories
+   4. Fabrics, Patterns, Washing & Ironing
+   5. Getting Dressed, Shaving & Grooming
+   6. Hair & Nail Care
+   7. Skin Care & Makeup
+   8. Bathing, Hygiene & Teeth Care
+   9. Perfume, Spa & Beauty Products
+   10. Tailors, Stylists & Beauty Jobs
+
+10. Work & Jobs
+   1. Common Job Titles
+   2. Job Hunting
+   3. Interviews
+   4. Contracts & Pay
+   5. Coworkers & Bosses
+   6. Shifts & Overtime
+   7. Leave & Holidays
+   8. Promotion & Resigning
+   9. Workplace Problems
+   10. Workplace Rules
+
+11. Banking & Finance
+   1. Bank Accounts
+   2. ATMs & Transfers
+   3. Loans & Debt
+   4. Savings, Interest & Investing
+   5. Insurance
+   6. Taxes
+   7. Bills & Payments
+   8. Fraud & Scams
+   9. Income & Expenses
+   10. Bankers, Tellers & Finance Jobs
+
+12. School & Reading
+   1. Classroom Items & Writing Tools
+   2. School Subjects & School Places
+   3. Students, Classmates & School Rules
+   4. Homework, Exams & Grades
+   5. University, College & Studying
+   6. School Activities & Library
+   7. Books, Stories, Poems & Reading Habits
+   8. Newspapers, Magazines & Publishing
+   9. Letters, Notes, Spelling & Punctuation
+   10. Teachers, Librarians, Authors & School Jobs
+
+13. Transport & Travel
+   1. Cars, Driving & Parking
+   2. Buses, Trains & Taxis
+   3. Bikes, Motorbikes, Petrol & Charging
+   4. Roads, Signs & Traffic Jams
+   5. Car Repairs, Accidents & Breakdowns
+   6. Trip Planning, Luggage & Travel Problems
+   7. Airports, Flights, Passports & Visas
+   8. Hotels, Resorts & Beaches
+   9. Sightseeing, Tours & Souvenirs
+   10. Drivers, Pilots, Guides & Travel Jobs
+
+14. City & Countries
+   1. Buildings & Public Places
+   2. Streets, Directions & Maps
+   3. Parks, Squares & Entertainment Places
+   4. Places of Worship & Government Offices
+   5. Housing Areas, City Life & Small Towns
+   6. Continents, Countries & Capitals
+   7. Nationalities, Languages, Flags & Symbols
+   8. Culture Differences & Foreign Food
+   9. Borders & Immigration
+   10. Town Planners, Diplomats & City Jobs
+
+15. Nature & Plants
+   1. Mountains, Hills, Rocks & Soil
+   2. Rivers, Lakes, Sea & Beaches
+   3. Forests, Jungles, Deserts & Plains
+   4. Pollution, Recycling & Waste
+   5. Saving Energy & Climate Change
+   6. Trees, Flowers, Plant Parts & Greenery
+   7. Gardening Tools, Planting & Growing
+   8. Watering & Houseplants
+   9. Herbs, Garden Fruits, Pests & Weeds
+   10. Gardeners, Rangers & Environment Jobs
+
+16. Weather & Science
+   1. Sun, Heat & Temperature
+   2. Rain, Storms, Wind & Clouds
+   3. Cold & Snow
+   4. Seasons, Forecasts & Weather Gear
+   5. Weather Small Talk
+   6. Sky, Light, Stars & Planets
+   7. Science Lab, Experiments & Inventions
+   8. Chemistry & Biology
+   9. Physics, Energy & Electricity
+   10. Scientists, Forecasters & Science Jobs
+
+17. Animals & Farming
+   1. Pets & Pet Care
+   2. Farm Animals & Raising Animals
+   3. Wild Animals & Zoos
+   4. Birds, Nests, Insects & Bugs
+   5. Fish, Sea Life & Fishing
+   6. Animal Body Parts, Actions & Sounds
+   7. Farms, Fields & Farm Machines
+   8. Crops, Paddy Fields, Harvest & Selling Produce
+   9. Village Life & Rural Problems
+   10. Vets, Farmers, Zookeepers & Animal Jobs
+
+18. Sports & Hobbies
+   1. Ball & Racket Sports
+   2. Water Sports, Running & Athletics
+   3. Martial Arts & Sports Gear
+   4. Teams, Players, Scores & Matches
+   5. Stadiums, Courts & Watching Sports
+   6. Reading for Fun, Collecting & Photography
+   7. Board, Card, Video Games & Puzzles
+   8. Outdoor Activities, Camping & Hiking
+   9. Weekend Plans & Relaxing at Home
+   10. Coaches, Referees & Sports Jobs
+
+19. Arts & Music
+   1. Drawing, Painting & Art Supplies
+   2. Handmade Crafts, Sewing & Knitting
+   3. Pottery, Sculpture & Design
+   4. Museums & Galleries
+   5. Colours, Shades & Describing Art
+   6. Instruments & Music Styles
+   7. Singing, Songs & Albums
+   8. Concerts, Theatre, Drama & Dance
+   9. Sound, Volume, Headphones & Speakers
+   10. Artists, Musicians, Dancers & Arts Jobs
+
+20. Movies, TV & Media
+   1. Movies & Cinema
+   2. TV Shows
+   3. Streaming
+   4. Genres
+   5. Actors & Characters
+   6. TV News
+   7. Radio & Podcasts
+   8. Ads & Commercials
+   9. Reviews & Ratings
+   10. Directors, Presenters & Media Jobs
+
+21. Technology & Internet
+   1. Phones & Computers
+   2. Apps, Software, Settings & Buttons
+   3. Cameras, Batteries & Charging
+   4. Smart Home Devices, AI & Robots
+   5. Tech Problems, Data & Storage
+   6. Going Online, Websites, Search & Online Gaming
+   7. Social Media, Posting, Influencers & Trends
+   8. Messaging, Chats & Email
+   9. Passwords, Online Safety & Online Manners
+   10. Programmers, Technicians & Tech Jobs
+
+22. Communication & Small Words
+   1. Talking, Speaking & Explaining
+   2. Asking, Answering & Question Words
+   3. Agreeing, Disagreeing & Arguments
+   4. Phone Calls, Polite Phrases & Polite Words
+   5. Language Learning & Grammar Words
+   6. Body Language & Exclamations
+   7. Pronouns & Linking Words
+   8. Place & Time Words
+   9. Yes, No, Maybe, Quantity Words & Adverbs
+   10. Interpreters, Receptionists & Communication Jobs
+
+23. Time & Numbers
+   1. Clock Time & Parts of the Day
+   2. Days, Months, Dates & Calendar Events
+   3. Past, Present & Future
+   4. Schedules, Early & Late, How Often
+   5. Counting, Big Numbers & Ordinals
+   6. Fractions, Percentages & Maths Basics
+   7. Length, Distance & Weight
+   8. Volume, Liquids & Shapes
+   9. Amounts & Quantities
+   10. Accountants, Cashiers & Number Jobs
+
+24. Describing Things
+   1. Colours
+   2. Sizes
+   3. Textures
+   4. Age & Condition
+   5. Quality
+   6. Materials
+   7. Opposites
+   8. Comparing
+   9. Position Words
+   10. Speed & Strength
+
+25. Government & Society
+   1. Government
+   2. Elections & Voting
+   3. IDs & Documents
+   4. Public Services
+   5. Social Issues, Rights & Equality
+   6. Military
+   7. World Affairs
+   8. Charity & Volunteering
+   9. Community
+   10. Politicians, Civil Servants & Government Jobs
+
+26. Religion & Celebrations
+   1. Religions
+   2. Prayer & Worship
+   3. Festivals
+   4. Birthdays, Gifts & Wishes
+   5. Parties
+   6. Decorations
+   7. Festive Food
+   8. Traditions & Customs
+   9. New Year
+   10. Religious Leaders, Event Planners & Celebration Jobs
+
+27. Tools & Building
+   1. Hand & Power Tools
+   2. Fixing Things & Workshop
+   3. Plumbing & Electrical Repairs
+   4. Painting, Decorating & Renovation
+   5. Measuring, Cutting, Nails, Screws & Glue
+   6. Safety Gear & Building Sites
+   7. Building Materials & Machines
+   8. Building a House & Parts of a Building
+   9. Architecture, Roads, Bridges & Building Problems
+   10. Builders, Plumbers, Electricians & Trade Jobs
+
+28. Emergencies & Disasters
+   1. Calling for Help
+   2. Fire
+   3. Accidents
+   4. First Aid
+   5. Floods, Storms & Earthquakes
+   6. Power Cuts
+   7. Lost & Stolen Items
+   8. Evacuation
+   9. Staying Safe
+   10. Firefighters, Paramedics & Rescue Jobs
+
+29. Actions & Thinking
+   1. Moving Your Body, Walking & Running
+   2. Hand Actions, Carrying & Lifting
+   3. Opening, Closing, Making & Breaking
+   4. Giving, Taking, Coming & Going
+   5. Starting, Stopping & Everyday Verbs
+   6. Thinking, Knowing & Imagining
+   7. Remembering, Forgetting, Learning & Understanding
+   8. Deciding, Choosing, Dreams & Plans
+   9. Ideas, Opinions & Beliefs
+   10. Problems, Solutions & Mistakes
+
+30. Law & Business
+   1. Police, Security & Reporting a Crime
+   2. Crimes, Traffic Offences & Rules
+   3. Courts, Trials & Laws
+   4. Prison, Victims & Witnesses
+   5. Office Items, Companies & Departments
+   6. Meetings & Presentations
+   7. Emails, Letters, Projects & Deadlines
+   8. Sales, Customers & Marketing
+   9. Running a Business & Business Travel
+   10. Lawyers, Judges, Managers & Business Jobs
+
